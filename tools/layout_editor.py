@@ -100,7 +100,7 @@ def sample_data(now):
         '多部新片确认全国上映日期',
     ]
     config = json.loads(CONFIG.read_text(encoding='utf-8'))
-    prices = [3386.5, 1259.2, 10084.0, 3900.5, 22226.9, 50182.9, 680.2, 607.1, 8.581, 1.118]
+    prices = [3386.5, 1.259, 10084.0, 3900.5, 22226.9, 50182.9, 680.2, 607.1, 8.581, 1.118]
     stocks = [
         {'ok': True, 'sym': item['sym'], 'label': item['name'], 'labelEn': item.get('nameEn'),
          'price': prices[i % len(prices)], 'changePct': 0.6 if i % 2 == 0 else -1.1,

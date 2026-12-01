@@ -16,8 +16,10 @@
       "mkt": "A"
     },
     {
-      "sym": "000688.SS",
-      "name": "科创50",
+      "sym": "588090.SS",
+      "name": "科创50ETF",
+      "nameEn": "STAR 50 ETF",
+      "priceDecimals": 3,
       "mkt": "A"
     },
     {
