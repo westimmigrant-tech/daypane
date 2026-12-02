@@ -1,16 +1,16 @@
 {
-  "ts": 1796211956126,
+  "ts": 1796212261255,
   "quotas": {
     "codex": {
       "ok": true,
       "windows": {
         "fiveHour": {
           "usedPercent": 0,
-          "resetsAt": 1796229956
+          "resetsAt": 1796230260
         },
         "weekly": {
           "usedPercent": 0,
-          "resetsAt": 1796816756
+          "resetsAt": 1796817060
         }
       }
     }
