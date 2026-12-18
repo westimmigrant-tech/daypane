@@ -1,5 +1,5 @@
 {
-  "ts": 1797565359806,
+  "ts": 1797565966499,
   "quotas": {
     "codex": {
       "ok": true,
@@ -9,7 +9,7 @@
           "resetsAt": 1797580089
         },
         "weekly": {
-          "usedPercent": 0,
+          "usedPercent": 1,
           "resetsAt": 1798166889
         }
       }
